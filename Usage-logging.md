@@ -4,11 +4,11 @@ Log entries are written either when a client disconnects or at specified interva
 
 In the directory specified for the transfer logs, time stamped files will be created in the following pattern:
 
-### for transmission (TX) logs:
+**for transmission (TX) logs:**
 ```
 <dir>/[prefix-]txlog-YYYYMMDDTHH:MM-YYYYMMDDTHH:MM
 ```
-### for reception (RX) logs:
+**for reception (RX) logs:**
 ```
 <dir>/[prefix-]rxlog-YYYYMMDDTHH:MM-YYYYMMDDTHH:MM
 ```
