@@ -24,7 +24,7 @@ The ringserver software may be used to implement a stand-alone SeedLink server. 
 
 * Users that already have miniSEED written to files may configure ringserver to continuously scan directories and files and read any newly arriving data.  Read [[How to configure ringserver as a SeedLink streaming server]] for more information.
 
-* Users that can write a program that can submit miniSEED (512-byte if miniSEED version 2) data to ringserver via DataLink (TCP/IP) simply need to configure the server to listen for DataLink connections and run their submission client.
+* Users that can write a program that can submit miniSEED (usually 512-byte records if miniSEED version 2) data to ringserver via DataLink (TCP/IP) simply need to configure the server to listen for DataLink connections and run their submission client.
 
 ## Usage logging
 
