@@ -6,15 +6,13 @@ Communicating with a server is generally done using the DataLink protocol over T
 
 The [dalitool](https://github.com/iris-edu/dalitool) program can be used to monitor and diagnose a ringserver instance.
 
-## Server configuration, on-the-fly changes
+## Server configuration
 
-The server can be configured using either command line options or a configuration file.
-
-Most options, if specified via the configuration file, can be changed on the fly and the server will take them into account without needing to restart.  These are referred to as _dynamic_ parameters.
+The server can be configured using either command line options or a configuration file.  Most options, if specified via the configuration file, can be changed on the fly and the server will take them into account without needing to restart.
 
 Please refer to the reference [ringserver configuration file](https://github.com/iris-edu/ringserver/blob/main/doc/ring.conf) with detailed descriptions of options, any options described as _Dynamic_ will be recognized and changed without restarting the server.
 
-Also see the [ringserver manual](https://github.com/iris-edu/ringserver/blob/main/doc/ringserver.md).
+Also see the [ringserver manual](https://github.com/iris-edu/ringserver/blob/main/doc/ringserver.md) for command line options.
 
 ## SeedLink support
 
