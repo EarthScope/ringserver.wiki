@@ -11,7 +11,7 @@ The IRIS DMC 'ringserver' software is capable of continuously scanning one or mo
 ## Quick start
 
 * Download the latest release ringserver source code from: https://github.com/iris-edu/ringserver/releases 
-* Compile ringserver and copy binary to a dedicated directory.  Note: for older SunOS/Solaris the `src/Makefile` may need to be edited.
+* Compile ringserver and copy the binary to a desired directory.  Note: for older SunOS/Solaris the `src/Makefile` may need to be edited.
 * Create configuration file (see below) in the dedicated directory.
 * Create required directories like "ring" and, optionally, "tlog" in the dedicated directory.
 * Run ringserver, for example: `$ ringserver ring.conf > ring.log 2>&1`
