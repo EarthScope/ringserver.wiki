@@ -14,7 +14,7 @@ The IRIS DMC 'ringserver' software is capable of continuously scanning one or mo
 * Compile ringserver and copy binary to a dedicated directory.  Note: for SunOS/Solaris the 'src/Makefile' needs to be edited.
 * Create configuration file (see below) in the dedicated directory.
 * Create required directories like "ring" and, optionally, "tlog" in the dedicated directory.
-* Run ringserver, for example: @$ ringserver ring.conf > ring.log 2>&1@
+* Run ringserver, for example: `$ ringserver ring.conf > ring.log 2>&1`
 * Use [dalitool](https://github.com/iris-edu/dalitool) or [slinktool](https://github.com/iris-edu/slinktool) to verify that data is flowing as expected.
 
 Any network firewall between the server and the clients must be
