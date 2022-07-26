@@ -39,8 +39,8 @@ A minimal configuration file for a simple SeedLink server might be:
 
 ```
 RingDirectory ring
-DataLinkPort 16000
-SeedLinkPort 18000
+ListenPort 16000
+ListenPort 18000
 ServerID "XX Seismic Network"
 TransferLogDirectory tlog
 TransferLogRX 0
