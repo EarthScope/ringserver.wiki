@@ -4,9 +4,9 @@ The IRIS DMC 'ringserver' software is capable of continuously scanning one or mo
 
 ## Requirements
 
-# Linux, Solaris or macOS operating system
-# C compiler to build the ringserver software
-# Process to create 512-byte miniSEED data records
+* Linux, Solaris or macOS operating system
+* C compiler to build the ringserver software
+* Process to create 512-byte miniSEED data records
 
 ## Quick start
 
@@ -45,7 +45,7 @@ ServerID "XX Seismic Network"
 TransferLogDirectory tlog
 TransferLogRX 0
 MSeedScan /data/miniseed/ StateFile=scan.state InitCurrentState=y
-</pre>
+```
 
 ## Executing the server
 
