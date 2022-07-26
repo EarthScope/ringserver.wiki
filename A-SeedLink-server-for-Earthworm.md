@@ -4,7 +4,7 @@ The _ew2ringserver_ program is included with Earthworm release 7.7 and later.  M
 
 These instructions are written with the assumption that the _ringserver_ and _ew2ringserver_ programs will be managed (started & stopped) using the framework commonly used to managed other processes in an Earthworm startstop system.
 
-1. Build latest ringserver program, source code available here: https://seiscode.iris.washington.edu/projects/ringserver
+1. Build latest ringserver program, source code available here: <https://github.com/iris-edu/ringserver/releases>
 
 _The ringserver binary should be copied or moved to a location in your PATH, it is often convenient to simply move it to the location of the Earthworm binaries._
 
