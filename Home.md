@@ -16,23 +16,23 @@ Please refer to the reference [ringserver configuration file](https://github.com
 
 Also see the [ringserver manual](https://github.com/iris-edu/ringserver/blob/master/doc/ringserver.md).
 
-## Usage logging
-
-The server can optionally write transfer logs to record all data sent from the server or submitted to the server for each connection.  Commonly this would be used to track data shipments to down stream users.
-
-[[Usage logging]] overview
-
 ## SeedLink support
 
 While the architecture implemented by ringserver is completely generic some additions have been made to support the "SeedLink":http://www.iris.edu/data/dmc-seedlink.htm protocol.  In particular for packets where the data are miniSEED records the server can be configured to serve the streams via SeedLink.
 
-## Stand-alone SeedLink server
+### Stand-alone SeedLink server
 
 The ringserver software may be used to implement a stand-alone SeedLink server.  One pre-requisite to serving data via SeedLink from ringserver to is have data formatted as miniSEED data records.  To accomplish this there are two options:
 
 * Users that already have miniSEED written to files may configure ringserver to continuously scan directories and files and read any newly arriving data.  Read [[How to configure ringserver as a SeedLink streaming server]] for more information.
 
 * Users that can write a program that can submit miniSEED (512-byte if miniSEED version 2) data to ringserver via DataLink (TCP/IP) simply need to configure the server to listen for DataLink connections and run their submission client.
+
+## Usage logging
+
+The server can optionally write transfer logs to record all data sent from the server or submitted to the server for each connection.  Commonly this would be used to track data shipments to down stream users.
+
+[[Usage logging]] overview
 
 ## Implementation and resource requirements
 
