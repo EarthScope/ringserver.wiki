@@ -1,12 +1,10 @@
-p{color:orange}. Note: This project is hosted at https://github.com/iris-edu/ringserver.  This documentation will remain here until they are migrated.
-
 Ringserver is a generic ring buffer.  The server is commonly used as a buffer for (near) real-time streaming feeds of time series data.  Each individual time series is usually identified with a stream name (for seismological data these are equivalent to unique channels).  The stream names are completely arbitrary allowing conventions to be created for specific needs.
 
 In general, data clients connect to the server and submit a "subscription" for specific streams and as other data clients submit data into the system they are sent to clients with matching subscriptions.  By identifying each buffer packet uniquely and allowing a client to select a starting point in the buffer, clients can resume broken connections without data loss.
 
-Communicating with a server is generally done using the DataLink protocol over TCP/IP.  A DataLink client can query the server for various server details, submit data, and subscribe to streams.  Server details can include stream lists, client lists and server statistics.  A library in C that implements the DataLink protocol is available.
+Communicating with a server is generally done using the DataLink protocol over TCP/IP.  A DataLink client can query the server for various server details, submit data, and subscribe to streams.  Server details can include stream lists, client lists and server statistics.  The [libdali](https://github.com/iris-edu/libdali) library, written in C, implements the DataLink protocol for clients.
 
-The [dalitool](https://github.com/iris-edu/dalitool) program can be used to monitor and diagnose a ringserver node.
+The [dalitool](https://github.com/iris-edu/dalitool) program can be used to monitor and diagnose a ringserver instance.
 
 ## Server configuration, on-the-fly changes
 
@@ -16,9 +14,9 @@ Most options, if specified via the configuration file, can be changed on the fly
 
 [[Configuring the server]]
 
-[[ringserver manual]]
+[ringserver manual](https://github.com/iris-edu/ringserver/blob/master/doc/ringserver.md)
 
-[[ringserver configuration file]] with detailed descriptions of options, any options described as _Dynamic_ will be recognized and changed without restarting the server.
+[ringserver configuration](https://github.com/iris-edu/ringserver/blob/master/doc/ring.conf) with detailed descriptions of options, any options described as _Dynamic_ will be recognized and changed without restarting the server.
 
 ## Usage logging
 
