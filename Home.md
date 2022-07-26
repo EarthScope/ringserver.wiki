@@ -32,13 +32,13 @@ The ringserver software may be used to implement a stand-alone SeedLink server. 
 
 The server can optionally write transfer logs to record all data sent from the server or submitted to the server for each connection.  Commonly this would be used to track data shipments to down stream users.
 
-[[Usage logging]] overview
+See the [[Usage logging]] overview for more details.
 
 ## Implementation and resource requirements
 
 The ring buffer managed by ringserver is a traditional first-in-first-out (FIFO) buffer, once the buffer is full adding new data packets pushes the oldest data packets out of the buffer.  The buffer can be run in any of these configurations:
 
-* (Default) As a memory-mapped file.  This allows the buffer to be larger than the available memory and be stateful.  Default size is 1 Gigabyte and is only limited to machine resources, buffer sizes above 2 Gigabytes will generally require a 64-bit binary.
+* (Default) As a memory-mapped file.  This allows the buffer to be larger than the available memory and be stateful (allowing restarts of the server with no loss of data).  Default size is 1 Gigabyte and is only limited to machine resources.  Buffer sizes above 2 Gigabytes will generally require a 64-bit binary.
 * Read from a file into memory on startup and written to the same file on shutdown.  Allows for a stateful buffer and for situations where memory-mapping is not possible or practical.
 * As a volatile memory-only buffer.  Used in special scenarios only, the buffer is lost on shutdown.
 
