@@ -22,7 +22,7 @@ Most options, if specified via the configuration file, can be changed on the fly
 
 The server can optionally write transfer logs to record all data sent from the server or submitted to the server for each connection.  Commonly this would be used to track data shipments to down stream users.
 
-[[Usage logging overview]]
+[[Usage logging]] overview
 
 ## SeedLink support
 
