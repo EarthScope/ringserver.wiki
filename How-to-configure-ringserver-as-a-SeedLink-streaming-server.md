@@ -33,7 +33,7 @@ Under SunOS/Solaris the 'src/Makefile' needs to be edited to include system netw
 
 ## Configuring ringserver
 
-Create a configuration file as described in the [[Configuration file options]].
+Create a configuration file with some options described in the [[Configuring the server]] page, and full details in the config fil
 
 A minimal configuration file for a simple SeedLink server might be:
 
