@@ -14,4 +14,4 @@ Common configuration file options are described below.
 
 **MseedScan** - Configure scanning of the a directory and sub-directories for miniSEED data.  It is strongly recommended to use the `StateFile` option to specify a file to store the scanning progress on server shutdown, allowing the server to be restarted without re-scanning data.  Turn on the `InitCurrentState` option to avoid scanning current data when no `StateFile` is present.
 
-**TransferLogDirectory* - Specify directory where transfer logs are to be written.  By default they are written daily and both transmission and reception logs are written.  This is optional, but if used the directory must be created.
+**TransferLogDirectory** - Specify directory where transfer logs are to be written.  By default they are written daily and both transmission and reception logs are written.  This is optional, but if used the directory must be created.
