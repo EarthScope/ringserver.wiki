@@ -18,7 +18,7 @@ Also see the [ringserver manual](https://github.com/iris-edu/ringserver/blob/mas
 
 ## SeedLink support
 
-While the architecture implemented by ringserver is completely generic some additions have been made to support the "SeedLink":http://www.iris.edu/data/dmc-seedlink.htm protocol.  In particular for packets where the data are miniSEED records the server can be configured to serve the streams via SeedLink.
+While the architecture implemented by ringserver is completely generic some additions have been made to support the [SeedLink](http://www.iris.edu/data/dmc-seedlink.htm) protocol.  In particular for packets where the data are miniSEED records the server can be configured to serve the streams via SeedLink.
 
 ### Stand-alone SeedLink server
 
