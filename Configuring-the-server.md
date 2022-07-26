@@ -1,4 +1,4 @@
-The ringserver program can be configured using either command line arguments or a configuration file.  The most common options are available as command line arguments, all options can be set in a configuration file.  All configuration file options are documented in the example configuration file that comes with the source code (*doc/ring.conf*) and in the man page (*doc/ringserver.1*).
+The ringserver program can be configured using either command line arguments or a configuration file.  The most common options are available as command line arguments, all options can be set in a configuration file.  All configuration file options are documented in the example [configuration file](https://github.com/iris-edu/ringserver/blob/master/doc/ring.conf) that is provided with the source code and in the [manual](https://github.com/iris-edu/ringserver/blob/master/doc/ringserver.md).
 
 Most configuration options can be changed on the fly.  The server will monitor the configuration file for changes and apply them as needed, this reduces the amount of down-time and eases the maintenance of a ringserver node.
 
