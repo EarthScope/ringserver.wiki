@@ -35,7 +35,7 @@ Class/Priority    OTHER 0
 
 ## The ringserver configuration file
 
-The ringserver program can be configured using command line parameters or a configuration file, "more details":/projects/ringserver/wiki/Configuring_the_server.  Many options are available for the ringserver, such as enabling shipment logging of all SeedLink connections, changing buffer sizes, limiting access by IP address, etc. See the ringserver(1) man page for full details.
+The ringserver program can be configured using command line parameters or a configuration file.  See [[Configuring the server]].  Many options are available for the ringserver, such as enabling shipment logging of all SeedLink connections, changing buffer sizes, limiting access by IP address, etc. See the [manual](https://github.com/iris-edu/ringserver/blob/main/doc/ringserver.md) for full details.
 
 The most important options to set for running a SeedLink server:
 
@@ -50,8 +50,8 @@ A minimal configuration file for a simple SeedLink server might be:
 ```
 # The ring buffer directory must already exist, create if needed
 RingDirectory /FULL/PATH/TO/ring
-DataLinkPort 16000
-SeedLinkPort 18000
+ListenPort 16000
+ListenPort 18000
 ServerID "XX Seismic Network"
 
 # Uncomment these to write transfer logs for a record of data served
