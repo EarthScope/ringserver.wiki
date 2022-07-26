@@ -1,10 +1,16 @@
-The ringserver program can be configured using either command line arguments or a configuration file.  The most common options are available as command line arguments, all options can be set in a configuration file.  All configuration file options are documented in the reference [configuration file](https://github.com/iris-edu/ringserver/blob/master/doc/ring.conf) and in the [manual](https://github.com/iris-edu/ringserver/blob/master/doc/ringserver.md) that are both provided with the source code.
+The ringserver program can be configured using either command line arguments or a configuration file.  The most common options are available as command line arguments, all options can be set in a configuration file.  It is recommended to use a configuration file for production operation of a server.  The advantages of using a configuration file are: more options available, use of dynamic options (options which can change during run time) and room for notes regarding the options.
 
-Most configuration options can be changed on the fly.  The server will monitor the configuration file for changes and apply them as needed, this reduces the amount of down-time and eases the maintenance of a ringserver node.
+All configuration file options are documented in the reference [configuration file](https://github.com/iris-edu/ringserver/blob/main/doc/ring.conf) and in the [manual](https://github.com/iris-edu/ringserver/blob/main/doc/ringserver.md) that are both provided with the source code.
 
-It is recommended to use a configuration file for production operation of a server.  The advantages of using a configuration file are: more options available, use of dynamic options (options which can change during run time) and room for notes regarding the options.
+## On-the-fly configuration changes
 
-Common configuration file options are described below.
+Most options, if specified via the configuration file, can be changed on the fly.  The server will monitor the configuration file for changes and apply them as needed, this reduces the amount of down-time and eases the maintenance of a ringserver instance.  These options are referred to as _dynamic_ parameters.
+
+Please refer to the reference [ringserver configuration file](https://github.com/iris-edu/ringserver/blob/master/doc/ring.conf) with detailed descriptions of options, any options described as _Dynamic_ will be recognized and changed without restarting the server.
+
+Also see the [ringserver manual](https://github.com/iris-edu/ringserver/blob/master/doc/ringserver.md).
+
+## Common configuration file options
 
 **RingDirectory** - This is a directory where ringserver will store the internal ring buffer contents.  Required, directory must be created.
 
